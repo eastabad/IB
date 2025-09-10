@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+uvicorn.out
+*.log
+.DS_Store
+.idea/
+.vscode/
+.env
