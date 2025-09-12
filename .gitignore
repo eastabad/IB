@@ -8,3 +8,4 @@ uvicorn.out
 .idea/
 .vscode/
 .env
+.venv

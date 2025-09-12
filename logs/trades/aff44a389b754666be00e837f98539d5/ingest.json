@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "trace_id": "aff44a389b754666be00e837f98539d5",
+    "ts": "2025-09-12T06:26:17.713108-04:00",
+    "symbol": "NVDA",
+    "in_rth": false
+  },
+  "payload": {
+    "ticker": "NVDA",
+    "action": "sell",
+    "quantity": 5.0,
+    "extras": {
+      "referencePrice": 177.55,
+      "indicator": "WaveMatrix shortWeakSignal",
+      "oscrating": 60,
+      "risk": 3,
+      "timeframe": "15m",
+      "trendrating": 0
+    },
+    "takeProfit": {
+      "limitPrice": 171.99
+    },
+    "stopLoss": {
+      "stopPrice": 180.23,
+      "stopType": "STOP"
+    },
+    "host": "127.0.0.1",
+    "port": 4001,
+    "client_id": 1,
+    "cancelOpenExisting": false,
+    "tif": "DAY",
+    "childTif": "GTC",
+    "outsideRth": true,
+    "dryRun": false,
+    "analysis_summary": "",
+    "data": {
+      "AIbandsignal": "green uptrend",
+      "BBPsignal": "bullpower ",
+      "CVDsignal": "cvdBelowMA",
+      "Current_timeframe": "15",
+      "HTFwave_signal": "Neutral",
+      "MAtrend": "1",
+      "MAtrend_timeframe1": "1",
+      "MAtrend_timeframe2": "1",
+      "MOMOsignal": "bearishmomo",
+      "Middle_smooth_trend": "Bullish ",
+      "POCtrend": "0",
+      "RSIHAsignal": "BearishHA",
+      "SQZsignal": "no squeeze",
+      "TrendTracerHTF": "-1",
+      "TrendTracersignal": "1",
+      "adaptive_timeframe_1": "60",
+      "adaptive_timeframe_2": "240",
+      "adxValue": "28.0314816291",
+      "center_trend": "Weak Bullish",
+      "choppiness": "44.8350737604",
+      "choppingrange_signal": "no chopping",
+      "ewotrend_state": "Weak Bullish",
+      "lastDemandText": "228.26 - 226.75 | 1H",
+      "lastSupplyText": "236.13 - 234.7 | 1H",
+      "obData": "Timeframe: 15; Bullish OB: 235.53 - 235.53; Bearish OB: 235.53 - 235.53",
+      "pmaText": "PMA Bearish",
+      "poc_summary": "Daily POC: 236.00; Prev DailyPOC: 234.00; Weekly POC: 236.00; Prev Weekly POC: 230.00; Monthly POC: 230.00; Prev Monthly POC: 204.00",
+      "ratingstatus": "Bullish-Strong-TrendDriven",
+      "rsi_state_trend": "Bullish",
+      "symbol": "GOOG",
+      "trend_change_volatility_stop": "233.07",
+      "wavemarket_state": "Short Weak"
+    },
+    "poc_summary": "Daily POC: 236.00; Prev DailyPOC: 234.00; Weekly POC: 236.00; Prev Weekly POC: 230.00; Monthly POC: 230.00; Prev Monthly POC: 204.00",
+    "poc_trend": 0,
+    "poc_trend_description": "震荡区间：价格在不同周期 POC 之间波动，多空分歧，观望为主"
+  }
+}

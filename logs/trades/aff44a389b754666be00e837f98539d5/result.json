@@ -1,0 +1,39 @@
+{
+  "mode": "entryBracket",
+  "orders": [
+    {
+      "orderId": 172,
+      "status": "PendingSubmit",
+      "filled": 0.0,
+      "avgFillPrice": 0.0,
+      "errorText": null
+    },
+    {
+      "orderId": 175,
+      "status": "PendingSubmit",
+      "filled": 0.0,
+      "avgFillPrice": 0.0,
+      "errorText": null
+    },
+    {
+      "orderId": 174,
+      "status": "Cancelled",
+      "filled": 0.0,
+      "avgFillPrice": 0.0,
+      "errorText": null
+    }
+  ],
+  "symbol": "NVDA",
+  "parentId": 172,
+  "takeProfitOrderId": 174,
+  "stopLossOrderId": 175,
+  "in_rth": false,
+  "parent_order_type": "LMT",
+  "parent_limit": 177.55,
+  "open_orders_cancelled": 0,
+  "cancelled_ids": [],
+  "tif": "DAY",
+  "childTif": "GTC",
+  "time": "2025-09-12T06:26:17.713108-04:00",
+  "trace_id": "aff44a389b754666be00e837f98539d5"
+}

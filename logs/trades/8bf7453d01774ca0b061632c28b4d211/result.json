@@ -1,0 +1,36 @@
+{
+  "mode": "entryBracket",
+  "orders": [
+    {
+      "orderId": 148,
+      "status": "PendingSubmit",
+      "filled": 0.0,
+      "avgFillPrice": 0.0
+    },
+    {
+      "orderId": 151,
+      "status": "ValidationError",
+      "filled": 0.0,
+      "avgFillPrice": 0.0
+    },
+    {
+      "orderId": 150,
+      "status": "Cancelled",
+      "filled": 0.0,
+      "avgFillPrice": 0.0
+    }
+  ],
+  "symbol": "CRCL",
+  "parentId": 148,
+  "takeProfitOrderId": 150,
+  "stopLossOrderId": 151,
+  "in_rth": false,
+  "parent_order_type": "LMT",
+  "parent_limit": 131.43,
+  "open_orders_cancelled": 0,
+  "cancelled_ids": [],
+  "tif": "DAY",
+  "childTif": "GTC",
+  "time": "2025-09-12T05:44:52.814662-04:00",
+  "trace_id": "8bf7453d01774ca0b061632c28b4d211"
+}

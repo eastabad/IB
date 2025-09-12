@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "trace_id": "5bd819083e9545e093c32405d056c8f7",
+    "ts": "2025-09-12T05:00:16.077026-04:00",
+    "symbol": "CRCL",
+    "in_rth": false
+  },
+  "payload": {
+    "ticker": "CRCL",
+    "action": "buy",
+    "quantity": 4.0,
+    "extras": {
+      "referencePrice": 131.43,
+      "indicator": "X SniperBuy MainTrend AI",
+      "timeframe": "15m",
+      "oscrating": 75,
+      "trendrating": 80,
+      "risk": 1
+    },
+    "takeProfit": {
+      "limitPrice": 135.16
+    },
+    "stopLoss": {
+      "stopPrice": 124.28,
+      "stopType": "STOP"
+    },
+    "host": "127.0.0.1",
+    "port": 4001,
+    "client_id": 1,
+    "cancelOpenExisting": false,
+    "tif": "DAY",
+    "childTif": "GTC",
+    "outsideRth": true,
+    "dryRun": false,
+    "data": {
+      "symbol": "CRCL",
+      "Current_timeframe": "15",
+      "CVDsignal": "cvdAboveMA",
+      "choppiness": "37.6385163893",
+      "adxValue": "26.1694347441",
+      "BBPsignal": "bullpower ",
+      "RSIHAsignal": "BullishHA",
+      "SQZsignal": "no squeeze",
+      "choppingrange_signal": "no chopping",
+      "rsi_state_trend": "Bearish",
+      "center_trend": "Strong Bullish",
+      "adaptive_timeframe_1": "60",
+      "adaptive_timeframe_2": "240",
+      "MAtrend": "1",
+      "MAtrend_timeframe1": "1",
+      "MAtrend_timeframe2": "-1",
+      "MOMOsignal": "bullishmomo",
+      "Middle_smooth_trend": "Bullish +",
+      "TrendTracersignal": "-1",
+      "TrendTracerHTF": "1",
+      "pmaText": "PMA Bullish",
+      "trend_change_volatility_stop": "111.29",
+      "AIbandsignal": "green uptrend",
+      "wavemarket_state": "Long Strong",
+      "HTFwave_signal": "Neutral",
+      "ratingstatus": "Bullish-Strong-TrendDriven",
+      "lastSupplyText": "118.82 - 117.19 | 1H",
+      "lastDemandText": "109.65 - 108.03 | 1H",
+      "obData": "Timeframe: 15; Bullish OB: 117.43 - 117.43; Bearish OB: 117.43 - 117.43",
+      "poc_summary": "Daily POC: 116.00; Prev DailyPOC: 109.00; Weekly POC: 116.00; Prev Weekly POC: 118.00; Monthly POC: 116.00; Prev Monthly POC: 150.00",
+      "POCtrend": "1",
+      "ewotrend_state": "Weak Bearish"
+    },
+    "poc_summary": "Daily POC: 116.00; Prev DailyPOC: 109.00; Weekly POC: 116.00; Prev Weekly POC: 118.00; Monthly POC: 116.00; Prev Monthly POC: 150.00",
+    "poc_trend": 1,
+    "poc_trend_description": "短期强势但中期承压：短线资金推高，但上周/月度 POC 压力仍在，谨慎追多",
+    "analysis_summary": ""
+  }
+}
